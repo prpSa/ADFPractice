@@ -1,0 +1,21 @@
+event,tag,sport,sport_code,sport_url
+World Cup Final 2026,international,Football,FB001,https://example.com/sports/football
+NBA Finals Game 7,playoff,Basketball,BB001,https://example.com/sports/basketball
+Wimbledon Men's Final,grand_slam,Tennis,TN001,https://example.com/sports/tennis
+Super Bowl LX,championship,American Football,AF001,https://example.com/sports/american-football
+Tour de France Stage 10,cycling_event,Cycling,CY001,https://example.com/sports/cycling
+Cricket World Cup Semi-Final,international,Cricket,CR001,https://example.com/sports/cricket
+US Open Women's Final,grand_slam,Tennis,TN002,https://example.com/sports/tennis
+Stanley Cup Final Game 5,playoff,Ice Hockey,IH001,https://example.com/sports/ice-hockey
+FIFA U-20 Championship,international,Football,FB002,https://example.com/sports/football
+Australian Open Men's Final,grand_slam,Tennis,TN003,https://example.com/sports/tennis
+Rugby World Cup Final,international,Rugby,RB001,https://example.com/sports/rugby
+MLB World Series Game 4,playoff,Baseball,BS001,https://example.com/sports/baseball
+MotoGP Grand Prix of Italy,race,MotoGP,MG001,https://example.com/sports/motogp
+Olympic 100m Final,olympics,Athletics,AT001,https://example.com/sports/athletics
+Boxing Heavyweight Title Fight,title_match,Boxing,BX001,https://example.com/sports/boxing
+Formula 1 Monaco Grand Prix,race,Formula 1,F101,https://example.com/sports/formula1
+Badminton World Championship Final,international,Badminton,BD001,https://example.com/sports/badminton
+Golf Masters Tournament,major,Golf,GF001,https://example.com/sports/golf
+Swimming World Championship 200m Freestyle,international,Swimming,SW001,https://example.com/sports/swimming
+Volleyball Nations League Final,international,Volleyball,VB001,https://example.com/sports/volleyball
